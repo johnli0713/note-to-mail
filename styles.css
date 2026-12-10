@@ -1,0 +1,115 @@
+.note-to-mail-status {
+  cursor: pointer;
+  color: var(--text-muted);
+}
+
+.note-to-mail-status:hover {
+  color: var(--text-normal);
+}
+
+.note-to-mail-input {
+  width: 100%;
+  margin: 12px 0;
+}
+
+.note-to-mail-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.note-to-mail-history {
+  padding: 0 8px 16px;
+}
+
+.note-to-mail-history-header {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: var(--background-primary);
+  padding: 10px 4px 8px;
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.note-to-mail-history-title {
+  font-size: var(--font-ui-medium);
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.note-to-mail-history-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.note-to-mail-history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.note-to-mail-history-row {
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-s);
+  padding: 8px 10px;
+  background: var(--background-secondary-alt);
+}
+
+.note-to-mail-history-row:hover {
+  border-color: var(--interactive-accent);
+}
+
+.note-to-mail-history-row-head {
+  display: grid;
+  grid-template-columns: 140px minmax(90px, 1fr) minmax(0, 2fr);
+  gap: 10px;
+  align-items: baseline;
+  cursor: pointer;
+}
+
+.note-to-mail-history-time {
+  font-family: var(--font-monospace);
+  font-size: var(--font-ui-smaller);
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.note-to-mail-history-subject {
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.note-to-mail-history-preview {
+  font-size: var(--font-ui-smaller);
+  color: var(--text-muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.note-to-mail-history-detail {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--background-modifier-border);
+}
+
+.note-to-mail-history-meta {
+  font-size: var(--font-ui-smaller);
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.note-to-mail-history-body {
+  line-height: 1.6;
+  max-height: 420px;
+  overflow: auto;
+}
+
+.note-to-mail-history-body p {
+  margin: 0 0 0.6em;
+}

@@ -1,0 +1,10 @@
+{
+  "id": "note-to-mail",
+  "name": "Note to Mail",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Send any Obsidian note to any email address in one click, with native editing, wiki links and a local sent history.",
+  "author": "Dr. Li",
+  "authorUrl": "https://github.com/johnli0713",
+  "isDesktopOnly": true
+}

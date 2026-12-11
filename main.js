@@ -7,7 +7,6 @@ const {
 } = obsidian;
 const net = require('net');
 const tls = require('tls');
-const os = require('os');
 
 const HISTORY_VIEW_TYPE = 'note-to-mail-history';
 
@@ -133,7 +132,7 @@ function sendSmtp(cfg, password, recipients, subject, body, callback) {
   const sendEhlo = (nextPhase) => {
     phase = nextPhase;
     multiline = [];
-    write('EHLO ' + (os.hostname() || 'localhost'));
+    write('EHLO localhost');
   };
 
   const readExtensions = (lines) => {
